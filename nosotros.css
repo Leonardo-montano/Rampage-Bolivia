@@ -1,0 +1,629 @@
+/* FUENTE aAbsoluteEmpire */
+@font-face {
+  font-family: 'aAbsoluteEmpire';
+  src: url('Fonts/aAbsoluteEmpire.ttf') format('truetype');
+  font-weight: 800;
+    }
+
+/* FUENTE Creato Display */
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Thin.otf') format('opentype');
+  font-weight: 200;
+  font-style: thin;
+    }
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: light;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: medium;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Bold.otf') format('opentype');
+  font-weight: 600;
+  font-style: bold;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-ExtraBold.otf') format('opentype');
+  font-weight: 700;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('/Fonts/CreatoDisplay-Black.otf') format('opentype');
+  font-weight: 800;
+}
+@keyframes pulse-black {
+  0% {
+    text-shadow: 0 0 2px rgba(0,0,0,0.7),
+                 0 0 4px rgba(0,0,0,0.5);
+  }
+  50% {
+    text-shadow: 0 0 8px rgba(0,0,0,1),
+                 0 0 16px rgba(0,0,0,0.8);
+  }
+  100% {
+    text-shadow: 0 0 2px rgba(0,0,0,0.7),
+                 0 0 4px rgba(0,0,0,0.5);
+  }
+}
+  @keyframes shine-red {
+    to {
+    background-position: 200% center;
+    }
+  }
+
+.layout {
+  display: block;
+}
+
+/* SIDEBAR PADRE */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 100vh;
+  z-index: 3;
+  background-color: black;
+  color: #e6e6e6;
+  display: flex;
+  flex-direction: column;
+  border-right: 2px solid #D1C89D;
+  padding: 20px;
+  box-sizing: border-box;
+}
+  /* RAMPAGE BOLIVIA PADRE */
+  .titulo h2 {
+    font-family: 'aAbsoluteEmpire';
+    font-size: 25px;
+    margin-bottom: 10px;
+  }
+    /* Rampage Bolivia Hijo Colores */
+    .titulo .vino {
+      color: #8B2635;
+    }
+    .titulo .dorado {
+      color: #D1C89D;
+    }
+  /* Comunidad Gamer */
+  .titulo p {
+    font-family: "CreatoDisplay";
+    font-size: 18px;
+    margin: 0px 0px 30px 0px;
+    color: #D1C89D;
+  }
+  /* Línea superior */
+  .separacion-superior {
+    border-top: 1px solid #D1C89D;
+    width: calc(100% + 40px);
+    margin-left: -20px;
+    margin-right: -20px;
+    margin-top: 0px;
+    margin-bottom: 25px;
+    box-sizing: border-box;
+  }
+  /* Quitar subrayado del menu */
+  .menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* espacio entre items */
+  }
+  /* Menu Estilo */
+  .menu ul li {
+  padding: 0; /* Elimina el padding del li */
+  border-radius: 8px;
+  overflow: hidden;
+}
+  /* Ajustar a */
+  .menu ul li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px; /* Mueve el padding aquí */
+    color: inherit;
+    text-decoration: none;
+    width: 100%;
+    height: 100%;
+    transition: background 0.2s;
+    border-radius: 8px;
+    font-family: "creatoDisplay";
+  }
+
+  /* Hover y activo sobre el enlace */
+  .menu ul li:not(.active) a:hover {
+    background-color: #d1c89d;
+    color: black;
+  }
+  /* Menu Hover */
+  .menu ul li:hover {
+    background-color: #D1C89D;
+    color: black;
+  }
+  /* Menu Active */
+  .menu ul li.active {
+    background-color: rgb(158, 22, 43);
+    color: #fff;
+  }
+  .footer-area {
+    margin-top: auto;      /* empuja todo el contenedor al fondo */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;             /* espacio entre carrito, línea y footer */
+  }
+  /* Carrito */
+  .carro {
+    background-color: transparent;
+    border: 1px solid #e6e6e6;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    cursor: pointer;
+    position: auto;
+
+  }
+        .carro:hover {
+    background: #d1c89d;      /* Amarillo */
+    color: #9e162b;           /* Texto vino */
+    transform: scale(1.08);   /* Animación de agrandar */
+    box-shadow: 0 4px 16px rgba(209,200,141,0.4); /* Sombra amarilla */
+  }
+  /* Línea inferior */
+  .separacion-inferior {
+    border-top: 1px solid #D1C89D;
+    width: calc(100% + 40px); /* 20px a cada lado */
+    margin-left: -20px;
+    margin-right: -20px;
+    margin-top: 0px;
+    position: auto;
+  }
+  /* Footer */
+  footer p{
+    font-size: 12px;
+    color: #d1c89d;
+    text-align: center;
+    margin-top: 10px;
+    position: auto;
+    font-family: "creatoDisplay";
+  }
+  /* Enlaces a */
+  a {
+  color: inherit;
+  text-decoration: none;
+  }
+
+    a button {
+      all: unset;
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+    }
+  
+
+    /* BODY */
+.html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.85) 100%),
+              url('Img/27.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* hace que el fondo siga al scroll */
+  background-repeat: no-repeat;
+  
+}
+/* HERO PADRE */
+.hero {
+  min-height: 100vh;
+  height: 100vh;
+  display: flex;
+  align-items: stretch; /* ocupar todo el alto */
+  justify-content: center;
+  margin: 0; /* eliminar margen superior */
+  padding: 0; /* eliminar padding interno */
+  margin-left: 300px;
+  width: calc(100vw - 300px);
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+/* HERO HIJO */
+.hero-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  box-sizing: border-box;
+}
+/* LAYOUT PADRE */
+.hero.sobre-nosotros { padding: 0; }
+
+/* ANIMACIÓN DE APARICIÓN (agrega la clase .in-view desde JS) */
+.hero.sobre-nosotros .layout-box,
+.hero.sobre-nosotros .intro-inner {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity .65s ease, transform .65s ease;
+}
+  .hero.sobre-nosotros .in-view {
+    opacity: 2;
+    transform: none;
+  }
+
+
+
+
+
+/* HERO PANEL INTRO: video centrado */
+.hero.sobre-nosotros .panel-intro {
+  position: relative;
+  top: 0;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* centra vertical y horizontal */
+  text-align: center;
+  overflow: visible;
+  margin-left: 0; /* eliminar espacio por sidebar */
+  width: 100%;    /* ocupar todo el ancho */
+}
+
+.hero.sobre-nosotros .panel-intro::before {
+  content: "";
+  position: absolute;
+  background: radial-gradient(circle, rgba(158,22,43,0.5) 0%, transparent 30%);
+  filter: blur(50px);
+  z-index: 950; /* encima del video (90) pero debajo del texto (960) */
+  pointer-events: none;
+  border: 3px solid #9e162b;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.55);
+  filter: drop-shadow(0 0 12px rgba(158, 22, 43, 0.6));
+  object-fit: cover;
+}
+
+/* BORDE ROJO DIFUSO */
+.hero.sobre-nosotros .panel-intro::after {
+  content: "";
+  position: absolute;
+  width: calc(100% + 0px);
+  height: calc(100% + 0px);
+  border: 3px solid rgba(158,22,43,0.8);
+  box-shadow: 0 0 40px rgba(158,22,43,0.9);
+  z-index: 951; /* encima del pseudo-elemento de luz, debajo del texto */
+  pointer-events: none;
+}
+
+
+    /* CONTENEDOR VIDEO DE INTRO */
+    .hero.sobre-nosotros .panel-intro .intro-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 90; /* debajo del pseudo-elemento */
+  filter: brightness(40%);
+    }
+
+
+    /* CONTENEDOR LETRAS DE INTRO*/
+    .hero.sobre-nosotros .panel-intro .intro-inner {
+      position: relative;
+      z-index: 960; /* encima del video pero debajo del sidebar */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 25px;
+      text-align: center;
+    }
+    /* SOBRE NOSOTROS */
+      .hero.sobre-nosotros .panel-intro .hero-tittle {
+      font-family: "aAbsoluteEmpire";
+      font-size: 120px;        /* mucho más grande */
+      line-height: 1.1;
+      filter: drop-shadow(0 0 48px rgba(158, 22, 43, 0.6));
+      text-shadow: 16px 16px 24px rgba(0, 0, 0, 0.9);
+      margin-bottom: 10px;
+      margin-top: 0;
+      animation: pulse-black 1s infinite, shine-red 3s linear infinite;
+    }
+      /* SOBRE */
+      .hero-tittle .blanco {
+        color: #e6e6e6;
+      }
+      /* NOSOTROS */
+      .hero-tittle .vino {
+        color: #9e162b;
+      }
+
+  /* DESCRIPCIÓN PANEL 1 Y CONTENIDO */
+  .hero.sobre-nosotros .panel-intro .hero-tittle-desc {
+    font-size: 32px;        /* más grande que antes */
+    max-width: 900px;
+    margin-top: 25px;
+    color: #D1C89D;
+    font-family: "CreatoDisplay", sans-serif;
+    filter: drop-shadow(0 0 6px #D1C89D);
+    
+  }
+
+
+
+/* PADRE PANELES 2,3,4,5,6*/
+.hero.sobre-nosotros .panel {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 6%;
+  box-sizing: border-box;
+  min-height: 70vh;   /* antes 100vh */
+  padding: 40px 6%;
+}
+  /* CONTENEDOR IMAGEN Y TEXTO */
+  .hero.sobre-nosotros .layout-box {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1200px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  /* ALTERNA IMAGEN TEXTO */
+  .hero.sobre-nosotros .layout-box.reverse {
+    flex-direction: row-reverse;
+  }
+    /* TÍTULOS */
+    .hero.sobre-nosotros .text-tittle,
+    .hero.sobre-nosotros .text-title {
+      font-size: 38px;
+      color: #D1C89D;
+      margin: 0 0 10px 0;
+      font-weight: 800;
+      animation: pulse-black 1s infinite, shine-red 3s linear infinite;
+      filter: drop-shadow(0 0 12px rgba(158, 22, 43, 0.6));
+      text-shadow: 16px 16px 24px rgba(0, 0, 0, 0.9);
+      text-align: center;
+      font-family: "aAbsoluteEmpire";
+    }
+    /* IMAGENES */
+    .hero.sobre-nosotros .image img {
+      width: min(600px, 45vw);
+      height: 50vh;
+      max-height: 60vh;
+      border-radius: 14px;
+      border: 3px solid #9e162b;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.55);
+      filter: drop-shadow(0 0 12px rgba(158, 22, 43, 0.6));
+      object-fit: cover;
+    }
+    /* TEXTO PADRE */
+    .hero.sobre-nosotros .text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+      color: #D1C89D;
+      font-family: "CreatoDisplay", sans-serif;
+      gap: 10px;
+    }
+      /* TEXTO PÁRRAFOS */
+      .hero.sobre-nosotros .text .text-content,
+      .hero.sobre-nosotros .text p {
+        font-size: 19px;
+        line-height: 1.6;
+        margin: 0;
+        max-width: 720px;
+        text-align: justify;
+      }
+  
+
+
+
+  /* PANEL FINAL */
+  .panel-final {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+  }
+  .panel-final h2 {
+    font-family: "aAbsoluteEmpire", sans-serif;
+    font-size: 90px;
+    line-height: 1.2;
+    color: #e6e6e6;
+    max-width: 1000px;
+    animation: shine-yellow 3s linear infinite;
+    background: linear-gradient(90deg, #fff 20%, #FFD700 50%, #fff 80%); /* Color Degradado */
+    background-size: 200% auto;         
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: shine-yellow 3s linear infinite;
+  }
+    /* Efecto Degradado PANEL FINAL */
+    @keyframes shine-yellow {
+    to {
+      background-position: 200% center;
+    }
+    }
+
+
+      /* UNETE A DISCORD */
+.hero .btn-discord {
+  background: #5865F2;
+  color: white;
+  font-family: "CreatoDisplay", sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 24px 48px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.hero .btn-discord:hover {
+  box-shadow: 0 4px 16px #5865F2;
+  background: linear-gradient(90deg, #5865F2 0%, #2535e6 50%, #5865F2 100%);
+  background-size: 200% auto;
+  animation: pulse-blue 1s infinite, shine-blue 3s linear infinite;
+}
+      @keyframes pulse-blue {
+        0% {
+          box-shadow: 0 0 0 0 #5865F2;
+        }
+        70% {
+          box-shadow: 0 0 0 16px rgba(158, 22, 43, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(158, 22, 43, 0);
+        }
+      }
+      @keyframes shine-blue {
+  to {
+    background-position: 200% center;
+  }}
+
+
+
+
+  /* CONTENEDOR PANEL 1 */
+  .hero.sobre-nosotros .panel-intro {
+    min-height: 100vh;  /* mantenemos fullscreen solo aquí */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+
+  /* BOTÓN CERRAR - GENERAL */
+.close-sidebar {
+  display: none; /* oculto por defecto */
+}
+
+
+.hamburger {
+  display: none;
+}
+
+
+
+/*=======================
+MEDIA QUERY (MÓVIL)
+=======================*/
+@media (max-width: 1000px) {
+  /* SIDEBAR MÓVIL */
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out;
+    width: 300px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1200;
+  }
+  .sidebar.active {
+    transform: translateX(0);
+  }
+  .close-sidebar {
+    display: block; /* visible solo en móvil */
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    color: #d1c89d;
+    font-size: 24px;
+    z-index: 1010;
+  }
+  /* HAMBURGER */
+  .hamburger {
+    position: fixed;
+    top: 50px;
+    left: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 35px;
+    height: 25px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1050; /* sobre overlay y video */
+    user-select: none;
+  }
+  .hamburger span {
+    display: block;
+    height: 4px;
+    background: #d1c89d;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+
+  /* OVERLAY */
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    z-index: 1000;
+  }
+  .overlay.active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  /* HERO PANEL INTRO */
+  .hero {
+    margin-left: 0; /* elimina el margen del sidebar */
+    width: 100%;
+  }
+  .hero.sobre-nosotros .panel-intro {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero.sobre-nosotros .panel-intro .hero-tittle {
+    font-size: 60px; /* más pequeño para pantallas chicas */
+  }
+}

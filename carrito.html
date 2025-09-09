@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!--Para añadir el título y el icono de la página-->
+        <title>Rampage</title>
+        <link rel="icon" type="image/png" href="favicon.ico">    
+  <!-- ...head igual que en index.html... -->
+  <link rel="stylesheet" href="carrito.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="layout">
+
+
+    <div id="hamburguer" class="hamburguer">
+      <i class="fas fa-bars"></i>
+    </div>
+
+    <!-- Overlay -->
+    <div id="overlay" class="overlay"></div>
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div class="sidebar-header">
+        <button id="closeSidebar" class="close-sidebar">&times;</button>
+      </div>
+      <div class="titulo">
+        <h2><span class="vino">RAMPAGE</span> <span class="dorado">BOLIVIA</span></h2>
+        <p>Comunidad Gamer</p>
+        <hr class="separacion-superior">
+        <nav class="menu">
+          <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+            <li><a href="tienda.html"><i class="fas fa-store"></i> Tienda</a></li>
+            <li><a href="comunidad.html"><i class="fas fa-users"></i> Comunidad</a></li>
+            <li><a href="torneos.html"><i class="fas fa-calendar"></i> Torneos</a></li>
+            <li><a href="nosotros.html"><i class="fas fa-info-circle"></i> Nosotros</a></li>
+            <li><a href="contacto.html"><i class="fas fa-comment"></i> Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+      <!-- Footer -->
+        <div class="footer-area">
+            <div class="carro">
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+            <div class="Inferior">
+                <hr class="separacion-inferior">
+            </div>
+            <footer>
+                <p>© 2025 Rampage Bolivia Hub</p>
+            </footer>
+        </div>
+    </aside> 
+
+    <!-- HERO CARRITO -->
+    <main class="hero">
+      <div class="hero-content">
+        <!-- Título -->
+        <div class="hero-tittle fade-in">
+          <h1>
+            <span class="blanco">TU</span>
+            <span class="vino">CARRITO</span>
+          </h1>
+          <div class="hero-text">
+            <p>Aquí puedes ver los productos que agregaste.</p>
+          </div>
+        </div>
+
+        <!-- Aquí se cargarán los productos del carrito -->
+        <div id="Layout-2-producto" class="carrito-contenedor"></div>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="carrito.js"></script>
+</body>
+</html>

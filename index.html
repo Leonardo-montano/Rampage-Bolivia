@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!--Para añadir el título y el icono de la página-->
+        <title>Rampage</title>
+        <link rel="icon" type="image/png" href="favicon.ico">
+    
+        <!-- Para enlazar HTML con CSS -->
+        <link rel="stylesheet" href="style.css">
+        <link rel="script" href="home.js">
+            
+        <!-- Para que el contenido sea adaptable a los links compartidos en redes sociales -->
+        <meta property="og:description" content="Descubre los mejores productos inspirados en Dota 2. Skins, artículos gamer y más, todo en un solo lugar. ¡Entra ya!">
+        <meta property="og:url" content="">
+        <meta property="og:image" content="">
+        <meta property="type" content="game"> 
+
+        <!-- Iconos -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+        
+
+        <style>
+            body {
+                width: 100%;
+                margin: 0;
+                background-color: #0f1117;
+                color: #e6e6e6;
+                font-family: "CreatoDisplay";
+
+            }
+
+            h1 {
+                font-size: 48px;
+                font-weight: 800; /* ExtraBold */
+            }
+
+            p {
+                font-size: 16px;
+                font-weight: 400; /* Regular */
+            }
+        </style>
+
+    </head>
+
+    <body>
+        <div class="layout">
+
+            <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+            </div>
+            <!-- SIDEBAR-->
+            <aside class="sidebar">
+
+
+                <!-- Botón cerrar sidebar -->
+                <div class="close-sidebar">
+                    <i class="fas fa-times"></i>
+                </div>
+            
+
+                <!-- Rampage Bolivia - Comunidad Gamer -->
+                <div class="titulo">
+                    <h2><span class="vino">RAMPAGE</span> <span class="dorado">BOLIVIA</span></h2>
+                    <p>Comunidad Gamer</p>
+            
+                <!-- Linea de Separación superior -->
+                <hr class="separacion-superior">        
+
+            
+                <!-- Tienda, Comunidad, Torneos, Nosotros, Contactos -->
+                <nav class="menu">
+                     <ul>
+                        <li class="active"><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                        <li><a href="tienda.html"><i class="fas fa-store"></i> Tienda</a></li>
+                        <li><a href="comunidad.html"><i class="fas fa-users"></i> Comunidad</a></li>
+                        <li><a href="torneos.html"><i class="fas fa-calendar"></i> Torneos</a></li>
+                        <li><a href="nosotros.html"><i class="fas fa-info-circle"></i> Nosotros</a></li>
+                        <li><a href="contacto.html"><i class="fas fa-comment"></i> Contacto</a></li>
+                    </ul>
+                </nav>
+                </div>
+
+            
+                <!-- Footer -->
+                <div class="footer-area">
+                    <a href="carrito.html" class="carro">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                    <div class="Inferior">
+                        <hr class="separacion-inferior">
+                    </div>
+                    <footer>
+                        <p>© 2025 Rampage Bolivia Hub</p>
+                    </footer>
+                </div>
+            </aside>
+
+
+            <!-- Overlay para cerrar al hacer click fuera del sidebar -->
+            <div class="overlay"></div>
+
+
+            <!-- HERO -->
+            <main class="hero">
+                <!-- Fondo Degradado -->
+                <div class="fondo-degradado"></div>
+                <div class="fondo-degradado"></div>
+                
+                <!-- RAMPAGE BOLIVIA -->
+                <div class="hero-content">
+                    <a href="https://discord.com/channels/1412616443459145770/1412616444901851360" 
+                    class="btn-discord " target="_blank"><i class="fa-brands fa-discord"></i>Únete a Discord</a>
+                    
+                    <h1 class= "fade-in">RAMPAGE BOLIVIA</h1>
+                    <!-- El Hub Gamer... -->    
+                    <div class="hero-text">
+                        <p class="hero-text fade-in">
+                        El hub gamer definitivo de Dota 2. Merchandising exclusivo y la comunidad <br>
+                        más épica del país. 
+                        </p>
+                    </div>
+                    <!-- Botones -->
+                    <div class="hero-buttons fade-in">
+                        <a href="tienda.html"><button class="btn-vino">
+                        <i class="fas fa-store"></i> Explorar Tienda
+                        </button></a>
+                        <a href="comunidad.html"><button class="btn-amarillo">
+                        <i class="fas fa-users"></i> Únete a la Comunidad
+                        </button></a>
+                    </div>
+                </div>
+            </main>
+    
+    <script src="home.js" defer></script>
+
+    </body>
+</html>

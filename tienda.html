@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!--Para añadir el título y el icono de la página-->
+        <title>Rampage</title>
+        <link rel="icon" type="image/png" href="favicon.ico">
+  <!-- ...head igual que en index.html... -->
+  <link rel="stylesheet" href="tienda.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="JavaScript" href="carrito.js">
+</head>
+<body>
+  <div class="layout">
+
+    <!-- Botón abrir sidebar -->
+    <div class="hamburger">
+    <i class="fa-solid fa-bars"></i>
+    </div>    
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+
+      <!-- Botón cerrar sidebar -->
+      <div class="close-sidebar">
+          <i class="fas fa-times"></i>
+      </div>
+
+
+      <div class="titulo">
+        <h2><span class="vino">RAMPAGE</span> <span class="dorado">BOLIVIA</span></h2>
+        <p>Comunidad Gamer</p>
+        <hr class="separacion-superior">
+        <nav class="menu">
+          <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+            <li class="active"><a href="tienda.html"><i class="fas fa-store"></i> Tienda</a></li>
+            <li><a href="comunidad.html"><i class="fas fa-users"></i> Comunidad</a></li>
+            <li><a href="torneos.html"><i class="fas fa-calendar"></i> Torneos</a></li>
+            <li><a href="nosotros.html"><i class="fas fa-info-circle"></i> Nosotros</a></li>
+            <li><a href="contacto.html"><i class="fas fa-comment"></i> Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+      <!-- Footer -->
+        <div class="footer-area">
+                    <a href="carrito.html" class="carro">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+            <div class="Inferior">
+                <hr class="separacion-inferior">
+            </div>
+            <footer>
+                <p>© 2025 Rampage Bolivia Hub</p>
+            </footer>
+        </div>
+    </aside>
+
+    <!-- HERO TIENDA -->
+    <main class="hero">
+
+
+            <div class="overlay"></div>
+
+
+                <!-- LAYOUT 2 -->
+            <div class="Layout-2 fade-in">
+                <div class="Layout-2-content">
+                    <!-- MERCHANDISING EXCLUSIVO -->
+                    <h1>
+                    <span class="blanco">MERCHANDISING</span>
+                    <span class="vino">EXCLUSIVO</span>
+                    </h1>
+                    <p>Los mejores productos de Dota 2 directo a Bolivia</p>
+                <!-- Primera Fila -->
+                <div class="Layout-2-producto">
+                  <!-- Llavero -->
+                  <div class="image-box">
+                    <img src="tienda/4.jpg" alt="Llaveros de Dota 2">
+                    <div class="producto-info">
+                      <div class="producto-nombre">Llavero Dota 2</div>
+                      <div class="producto-precio">Bs. 20</div>
+                      <button onclick="agregarAlCarrito('Llavero Dota 2', 20, 'tienda/4.jpg')" class="btn-carrito">Agregar al carrito</button>
+                    </div>
+                  </div>
+
+                  <!-- Polera -->
+                  <div class="image-box">
+                    <img src="tienda/2.webp" alt="Polera de Dota 2">
+                    <div class="producto-info">
+                      <div class="producto-nombre">Polera Dota 2</div>
+                      <div class="producto-precio">Bs. 150</div>
+                      <button onclick="agregarAlCarrito('Polera Dota 2', 150, 'tienda/2.webp')" class="btn-carrito">Agregar al carrito</button>
+                    </div>
+                  </div>
+
+                  <!-- Mousepad -->
+                  <div class="image-box">
+                    <img src="tienda/3.webp" alt="Mousepad de Dota 2">
+                    <div class="producto-info">
+                      <div class="producto-nombre">Mousepad Dota 2</div>
+                      <div class="producto-precio">Bs. 80</div>
+                      <button onclick="agregarAlCarrito('Mousepad Dota 2', 80, 'tienda/3.webp')" class="btn-carrito">Agregar al carrito</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Segunda fila -->
+                <div class="Layout-2-producto">
+                  <!-- Poster -->
+                  <div class="image-box">
+                    <img src="tienda/6.webp" alt="Poster Dota 2">
+                    <div class="producto-info">
+                      <div class="producto-nombre">Poster Dota 2</div>
+                      <div class="producto-precio">Bs. 50</div>
+                      <button onclick="agregarAlCarrito('Poster Dota 2', 50, 'tienda/6.webp')" class="btn-carrito">Agregar al carrito</button>
+                    </div>
+                  </div>
+
+                  <!-- Taza -->
+                  <div class="image-box">
+                    <img src="tienda/7.webp" alt="Taza Dota 2">
+                    <div class="producto-info">
+                      <div class="producto-nombre">Taza Dota 2</div>
+                      <div class="producto-precio">Bs. 35</div>
+                      <button onclick="agregarAlCarrito('Taza Dota 2', 35, 'tienda/7.webp')" class="btn-carrito">Agregar al carrito</button>
+                    </div>
+                  </div>
+
+                  <!-- Figura -->
+                  <div class="image-box">
+                    <img src="tienda/8.png" alt="Figura Dota 2">
+                    <div class="producto-info">
+                      <div class="producto-nombre">Figura Dota 2</div>
+                      <div class="producto-precio">Bs. 200</div>
+                      <button onclick="agregarAlCarrito('Figura Dota 2', 200, 'tienda/8.png')" class="btn-carrito">Agregar al carrito</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Botón Explorar Tienda -->
+                <a href="carrito.html" class= "btn-tienda">
+                  Ir al Carrito
+                  <span class="icon-flecha"><i class="fas fa-arrow-right"></i></span>
+                </a>
+                </div>
+            </div>
+    </main>
+
+  </div>
+
+<script src="tienda.js"></script>
+</body>
+</html>

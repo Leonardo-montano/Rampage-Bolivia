@@ -1,0 +1,501 @@
+/* FUENTE aAbsoluteEmpire */
+@font-face {
+  font-family: 'aAbsoluteEmpire';
+  src: url('Fonts/aAbsoluteEmpire.ttf') format('truetype');
+  font-weight: 800;
+    }
+
+/* FUENTE Creato Display */
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Thin.otf') format('opentype');
+  font-weight: 200;
+  font-style: thin;
+    }
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: light;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: medium;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Bold.otf') format('opentype');
+  font-weight: 600;
+  font-style: bold;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-ExtraBold.otf') format('opentype');
+  font-weight: 700;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('/Fonts/CreatoDisplay-Black.otf') format('opentype');
+  font-weight: 800;
+}
+
+.layout {
+  display: block;
+}
+
+/* SIDEBAR PADRE */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 100vh;
+  z-index: 3;
+  background-color: black;
+  color: #e6e6e6;
+  display: flex;
+  flex-direction: column;
+  border-right: 2px solid #D1C89D;
+  padding: 20px;
+  box-sizing: border-box;
+}
+  /* RAMPAGE BOLIVIA PADRE */
+  .titulo h2 {
+    font-family: 'aAbsoluteEmpire';
+    font-size: 25px;
+    margin-bottom: 10px;
+  }
+    /* Rampage Bolivia Hijo Colores */
+    .titulo .vino {
+      color: #8B2635;
+    }
+    .titulo .dorado {
+      color: #D1C89D;
+    }
+  /* Comunidad Gamer */
+  .titulo p {
+    font-family: "CreatoDisplay";
+    font-size: 18px;
+    margin: 0px 0px 30px 0px;
+    color: #D1C89D;
+  }
+  /* Línea superior */
+  .separacion-superior {
+    border-top: 1px solid #D1C89D;
+    width: calc(100% + 40px);
+    margin-left: -20px;
+    margin-right: -20px;
+    margin-top: 0px;
+    margin-bottom: 25px;
+    box-sizing: border-box;
+  }
+  /* Quitar subrayado del menu */
+  .menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* espacio entre items */
+  }
+  /* Menu Estilo */
+  .menu ul li {
+  padding: 0; /* Elimina el padding del li */
+  border-radius: 8px;
+  overflow: hidden;
+}
+  /* Ajustar a */
+  .menu ul li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px; /* Mueve el padding aquí */
+    color: inherit;
+    text-decoration: none;
+    width: 100%;
+    height: 100%;
+    transition: background 0.2s;
+    border-radius: 8px;
+    font-family: "creatoDisplay";
+  }
+
+  /* Hover y activo sobre el enlace */
+  .menu ul li:not(.active) a:hover {
+    background-color: #d1c89d;
+    color: black;
+  }
+  /* Menu Hover */
+  .menu ul li:hover {
+    background-color: #D1C89D;
+    color: black;
+  }
+  /* Menu Active */
+  .menu ul li.active {
+    background-color: rgb(158, 22, 43);
+    color: #fff;
+  }
+  .footer-area {
+    margin-top: auto;      /* empuja todo el contenedor al fondo */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;             /* espacio entre carrito, línea y footer */
+  }
+  /* Carrito */
+  .carro {
+    background-color: transparent;
+    border: 1px solid #e6e6e6;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    cursor: pointer;
+    position: auto;
+
+  }
+    .carro:hover {
+    background: #d1c89d;      /* Amarillo */
+    color: #9e162b;           /* Texto vino */
+    transform: scale(1.08);   /* Animación de agrandar */
+    box-shadow: 0 4px 16px rgba(209,200,141,0.4); /* Sombra amarilla */
+  }
+  /* Línea inferior */
+  .separacion-inferior {
+    border-top: 1px solid #D1C89D;
+    width: calc(100% + 40px); /* 20px a cada lado */
+    margin-left: -20px;
+    margin-right: -20px;
+    margin-top: 0px;
+    position: auto;
+  }
+  /* Footer */
+  footer p{
+    font-size: 12px;
+    color: #d1c89d;
+    text-align: center;
+    margin-top: 10px;
+    position: auto;
+    font-family: "creatoDisplay";
+  }
+  /* Enlaces a */
+  a {
+  color: inherit;
+  text-decoration: none;
+  }
+
+    a button {
+      all: unset;
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+    }
+
+
+
+
+
+/* BODY */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.85) 100%),
+              url('Img/27.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* hace que el fondo siga al scroll */
+  background-repeat: no-repeat;
+  overflow-x: hidden; /* Oculta el scroll horizontal */
+  overflow-y: auto;   /* Permite scroll vertical */
+}
+/* HERO PADRE */
+.hero {
+  min-height: 100vh;
+  height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  margin-left: 300px; /* para no tapar el sidebar */
+  width: calc(100vw - 300px);
+  box-sizing: border-box;
+}
+/* HERO HIJO */
+.hero-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  padding: 100px 20px 40px 20px;
+  box-sizing: border-box;
+}
+
+
+  /* COMUNIDAD DOTA2 */
+  .hero-tittle h1 {
+    font-family: "aAbsoluteEmpire", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    margin-top: 0;
+  }
+    .hero-tittle .blanco {
+      color: #e6e6e6;
+    }
+    .hero-tittle .vino {
+      color: #9e162b;
+    }
+  /* DESCRIPCIÓN */
+  .hero-tittle p {
+    font-size: 24px;
+    color: #D1C89D;
+    margin-top: 15px;
+    margin-bottom: 70px;
+    font-family: "CreatoDisplay", sans-serif;
+  }
+
+/* PADRE CUADRADOS */
+.hero-box {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;         /* permite que los elementos bajen a la siguiente fila */
+  justify-content: center; /* centra horizontalmente */
+  align-items: center;     /* centra verticalmente */
+  gap: 120px;               /* espacio entre cuadros */
+  margin-bottom: 40px;
+}
+/* HIJO CUADRADOS */
+.hero-box .grupo-box {
+  width: 320px;
+  height: 400px;
+  background: black;
+  border-radius: 24px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.35);
+  border: 3px solid #9e162b;
+  box-shadow: 0 0 5px 6px rgba(158, 22, 43, 0.4);
+  padding: 20px;
+  text-align: center;
+}
+  /* ICONO ESTILO */  
+.hero-box .icon-style {
+  width: 140px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px; /* ajustá según cómo querés que se vea */
+  color: #fff; /* o cualquier color */
+  filter: drop-shadow(0 0 12px #9e162b); /* ejemplo: glow rojo */
+  margin-bottom: 12px;
+}
+
+    /* NOMBRE DEL GRUPO */
+  .hero-box .grupo-nombre {
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 10px;
+    font-family: "CreatoDisplay", sans-serif;
+  }
+  /* DESCRIPCIÓN DEL GRUPO */
+  .hero-box .grupo-descripcion {
+    font-size: 16px;
+    color: #D1C89D;
+    text-align: justify;
+    flex-grow: 1;
+    margin-bottom: 20px;
+    font-family: "CreatoDisplay", sans-serif;
+  }
+
+  /* UNETE A DISCORD */
+  .btn-comunidad {
+    margin-top: 0;
+    background: transparent;
+    color: white;
+    font-family: "CreatoDisplay", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 14px 32px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    transition: background 0.2s, box-shadow 0.2s;
+    border-color: #9e162b;
+    border: 3px solid #9e162b;
+  }
+    .btn-comunidad:hover {
+      box-shadow: 0 4px 16px rgba(158,22,43,0.3);
+      animation: pulse-red 1s infinite, shine-intense 3s linear infinite;
+      background: linear-gradient(90deg, #8B2635 0%, #ff2a4d 50%, #c82333 100%);
+      background-size: 200% auto;
+      box-shadow: 0 0 0 0 rgba(158, 22, 43, 0.7);
+    }
+
+
+
+
+
+
+/* Estado inicial (oculto) */
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+/* Estado visible (cuando entra en pantalla) */
+.fade-in.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+  /* BOTÓN CERRAR - GENERAL */
+.close-sidebar {
+  display: none; /* oculto por defecto */
+}
+
+
+@media screen and (max-width: 1024px) {
+
+  /* Sidebar fuera de pantalla */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -300px; 
+    width: 300px; /* Reducido para que entren 2 columnas */
+    height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+    transition: left 0.3s ease;
+    z-index: 102; /* Debajo del overlay y X */
+  }
+
+  /* Sidebar activo */
+  .sidebar.active {
+    left: 0;
+    z-index: 102; 
+  }
+
+  /* Botón hamburguesa */
+  .hamburger {
+    display: flex;
+    position: fixed;
+    top: 50px;
+    left: 50px;
+    font-size: 30px;
+    color: #D1C89D;
+    cursor: pointer;
+    z-index: 100; /* Debajo de todo */
+    user-select: none;
+  }
+
+  /* Botón cerrar dentro del sidebar */
+  .close-sidebar {
+    display: block; /* visible solo en móvil */
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    color: #d1c89d;
+    font-size: 24px;
+    z-index: 1010;
+  }
+
+  /* Mostrar X cuando sidebar activo */
+  .sidebar.active .close-sidebar {
+    display: block;
+  }
+
+  /* Overlay gris semi-transparente */
+  .overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0,0,0,0.6);
+    z-index: 101; /* Entre hamburger y sidebar */
+    transition: opacity 0.3s ease;
+  }
+
+  .overlay.active {
+    display: block;
+  }
+
+  /* Hero ocupa todo el ancho cuando sidebar oculto */
+  .hero {
+    margin-left: 0 !important;
+    width: 100vw !important;
+    padding: 20px;
+  }
+
+  /* Contenido principal centrado */
+  .hero-content {
+    padding: 80px 20px 40px 20px;
+  }
+
+  /* Hero-box: 2 columnas con espacio suficiente */
+  .hero-box {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 30px; /* menor que antes para ajustar espacio */
+    justify-content: center;
+  }
+
+  @media screen and (min-width: 600px) {
+    .hero-box {
+      grid-template-columns: 1fr 1fr; /* 2 columnas */
+    }
+  }
+
+  /* Ajuste de grupo-box en móvil */
+  .hero-box .grupo-box {
+    width: 100%;
+    max-width: 240px; /* reducido para que entren 2 sin superposición */
+    height: auto;
+    padding: 20px;
+  }
+
+  /* Iconos más pequeños */
+  .hero-box .icon-style {
+    font-size: 40px;
+    width: 80px;
+    height: 50px;
+  }
+
+  /* Título del hero más pequeño */
+  .hero-tittle h1 {
+    font-size: 32px;
+  }
+
+  .hero-tittle p {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+
+  /* Botón discord más pequeño */
+  .btn-comunidad {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}

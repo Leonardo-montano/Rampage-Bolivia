@@ -1,0 +1,502 @@
+/* FUENTE aAbsoluteEmpire */
+@font-face {
+  font-family: 'aAbsoluteEmpire';
+  src: url('Fonts/aAbsoluteEmpire.ttf') format('truetype');
+  font-weight: 800;
+    }
+
+/* FUENTE Creato Display */
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Thin.otf') format('opentype');
+  font-weight: 200;
+  font-style: thin;
+    }
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: light;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: medium;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-Bold.otf') format('opentype');
+  font-weight: 600;
+  font-style: bold;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('Fonts/CreatoDisplay-ExtraBold.otf') format('opentype');
+  font-weight: 700;
+}
+@font-face {
+  font-family: 'CreatoDisplay';
+  src: url('/Fonts/CreatoDisplay-Black.otf') format('opentype');
+  font-weight: 800;
+}
+
+.layout {
+  display: block;
+}
+
+/* SIDEBAR PADRE */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 100vh;
+  z-index: 3;
+  background-color: black;
+  color: #e6e6e6;
+  display: flex;
+  flex-direction: column;
+  border-right: 2px solid #D1C89D;
+  padding: 20px;
+  box-sizing: border-box;
+}
+  /* RAMPAGE BOLIVIA PADRE */
+  .titulo h2 {
+    font-family: 'aAbsoluteEmpire';
+    font-size:25px;
+    margin-bottom: 10px;
+  }
+    /* Rampage Bolivia Hijo Colores */
+    .titulo .vino {
+      color: #8B2635;
+    }
+    .titulo .dorado {
+      color: #D1C89D;
+    }
+  /* Comunidad Gamer */
+  .titulo p {
+    font-family: "CreatoDisplay";
+    font-size: 18px;
+    margin: 0px 0px 30px 0px;
+    color: #D1C89D;
+  }
+  /* Línea superior */
+  .separacion-superior {
+    border-top: 1px solid #D1C89D;
+    width: calc(100% + 40px);
+    margin-left: -20px;
+    margin-right: -20px;
+    margin-top: 0px;
+    margin-bottom: 25px;
+    box-sizing: border-box;
+  }
+  /* Quitar subrayado del menu */
+  .menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* espacio entre items */
+  }
+  /* Menu Estilo */
+  .menu ul li {
+  padding: 0; /* Elimina el padding del li */
+  border-radius: 8px;
+  overflow: hidden;
+}
+  /* Ajustar a */
+  .menu ul li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px; /* Mueve el padding aquí */
+    color: inherit;
+    text-decoration: none;
+    width: 100%;
+    height: 100%;
+    transition: background 0.2s;
+    border-radius: 8px;
+  }
+
+  /* Hover y activo sobre el enlace */
+  .menu ul li:not(.active) a:hover {
+    background-color: #d1c89d;
+    color: black;
+  }
+  /* Menu Hover */
+  .menu ul li:hover {
+    background-color: #D1C89D;
+    color: black;
+  }
+  /* Menu Active */
+  .menu ul li.active {
+    background-color: rgb(158, 22, 43);
+    color: #fff;
+  }
+  .footer-area {
+    margin-top: auto;      /* empuja todo el contenedor al fondo */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;             /* espacio entre carrito, línea y footer */
+  }
+  /* Carrito */
+  .carro {
+    background-color: transparent;
+    border: 1px solid #e6e6e6;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    cursor: pointer;
+    position: auto;
+
+  }
+  .carro:hover {
+    background: #d1c89d;      /* Amarillo */
+    color: #9e162b;           /* Texto vino */
+    transform: scale(1.08);   /* Animación de agrandar */
+    box-shadow: 0 4px 16px rgba(209,200,141,0.4); /* Sombra amarilla */
+  }
+  /* Línea inferior */
+  .separacion-inferior {
+    border-top: 1px solid #D1C89D;
+    width: calc(100% + 40px); /* 20px a cada lado */
+    margin-left: -20px;
+    margin-right: -20px;
+    margin-top: 0px;
+    position: auto;
+  }
+  /* Footer */
+  footer p{
+    font-size: 12px;
+    color: #d1c89d;
+    text-align: center;
+    margin-top: 10px;
+    position: auto;
+  }
+  /* Enlaces a */
+  a {
+  color: inherit;
+  text-decoration: none;
+  }
+
+    a button {
+      all: unset;
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+    }
+
+
+
+/* HERO PADRE */
+.hero {
+  position: relative;
+  top: 0;
+  left: 300px;
+  width: calc(100vw - 300px);
+  height: 100vh;
+  background-image: url(Img/20.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow: hidden;
+  z-index: 2;
+}
+  /* Transparencia negra del fondo */
+  .fondo-degradado {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.0);   /* DEGRADADO NEGRO */
+    z-index: 0;
+  }
+  /* HERO HIJO CONTENIDO */
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    z-index: 1;
+    gap: 20px;                     /* espacio entre h1, texto y botones */
+  }
+    /* UNETE A DISCORD */
+.hero .btn-discord {
+  position: absolute;
+  top: 40px;
+  right: 50px;
+
+  background: #5865F2;
+  color: white;
+  font-family: "CreatoDisplay", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 12px 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.hero .btn-discord:hover {
+  box-shadow: 0 4px 16px #5865F2;
+  background: linear-gradient(90deg, #5865F2 0%, #2535e6 50%, #5865F2 100%);
+  background-size: 200% auto;
+  animation: pulse-blue 1s infinite, shine-blue 3s linear infinite;
+}
+      @keyframes pulse-blue {
+        0% {
+          box-shadow: 0 0 0 0 #5865F2;
+        }
+        70% {
+          box-shadow: 0 0 0 16px rgba(158, 22, 43, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(158, 22, 43, 0);
+        }
+      }
+      @keyframes shine-blue {
+  to {
+    background-position: 200% center;
+  }}
+  /* Rampage Bolivia */
+  .hero h1 {
+    font-size: 100px;
+    color: #fff;
+    margin: 0;
+    font-family: "aAbsoluteEmpire";
+    background: linear-gradient(90deg, #fff 20%, #FFD700 50%, #fff 80%); /* Color Degradado */
+    background-size: 200% auto;         
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: shine-yellow 3s linear infinite;
+  }
+  /* Efecto Degradado Rampage Bolivia */
+  @keyframes shine-yellow {
+  to {
+    background-position: 200% center;
+  }
+  }
+  /* El Hub Gamer Definitivo de Bolivia... */
+  .hero-text {
+    font-size: 25px;
+    color: #D1C89D;
+    max-width: 1000px;      /* Ancho del texto */
+    margin: 0 auto;
+    line-height: 1.5;
+    font-family: "CreatoDisplay";
+  }
+
+  /* Botones Hero */
+  .hero-buttons {
+    display: flex;
+    gap: 15px;                         /* espacio entre botones */
+    justify-content: center;
+    margin-top: 20px;
+  }
+  /* Boton Tienda */
+  .btn-vino {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 25px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    background: #8B2635; /* degradado tipo Rampage Bolivia */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+    /* Separación texto-icono */
+    .btn-vino i {
+      margin-right: 8px;
+    }
+    /* Efecto degradado */
+    .btn-vino::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+        height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.5), transparent);
+      transition: left 0.5s;
+    }
+    /* Rapidez del degradado */
+    .btn-vino:hover::before {
+      left: 100%;
+    }
+    /* Efecto Pulso Amarillo */
+    .btn-vino:hover{
+      animation: pulse-yellow 1s infinite;
+      background-color: #9e1d1d;
+    }
+
+  /* Boton Comunidad */
+  .btn-amarillo {
+    background-color: #D1C89D;
+    color: #000;
+    border: 2px solid #D1C89D;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 20px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+    /* Separación texto-icono */
+    .btn-amarillo i {
+      margin-right: 8px;
+    }
+    /* Efecto degradado */
+    .btn-amarillo::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.5), transparent);
+      transition: left 0.5s;
+    }
+    /* Rapidez del degradado */
+    .btn-amarillo:hover::before {
+      left: 100%;
+    }
+    /* Efecto Pulso amarillo */
+    .btn-amarillo:hover {
+      animation: pulse-yellow 1s infinite;
+      background-color: #f7d935;
+    }
+    /* Creación Efecto Pulse */
+    @keyframes pulse-yellow {
+      0% {
+        box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.7);
+      }
+      70% {
+        box-shadow: 0 0 0 10px rgba(255, 215, 0, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(255, 215, 0, 0);
+      }
+    }
+
+  
+/* EFECTO DE APARICIÓN */
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+  .fade-in.in-view {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+    /* BOTÓN CERRAR - GENERAL */
+.close-sidebar {
+  display: none; /* oculto por defecto */
+}
+
+/* Ocultar hamburguesa en desktop */
+.hamburger { display: none; }
+
+/* Sidebar y overlay responsive */
+@media screen and (max-width: 768px) {
+
+  /* Sidebar fuera de pantalla inicialmente */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -300px; /* fuera de pantalla */
+    width: 300px;
+    height: 100vh;
+    background-color: black;
+    padding: 20px;
+    box-sizing: border-box;
+    transition: left 0.3s ease;
+    z-index: 1200; /* importante: debe estar por encima de hero */
+  }
+
+  /* Sidebar activo */
+  .sidebar.active {
+    left: 0;
+  }
+
+  /* Botón hamburguesa */
+  .hamburger {
+    display: flex;
+    position: fixed;
+    top: 50px;
+    left: 50px; /* arriba a la izquierda */
+    font-size: 28px;
+    color: #D1C89D;
+    cursor: pointer;
+    z-index: 1500; /* encima de sidebar */
+  }
+
+  /* Botón cerrar dentro del sidebar */
+    .close-sidebar {
+    display: block; /* visible solo en móvil */
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    color: #d1c89d;
+    font-size: 24px;
+    z-index: 4;
+  }
+
+  /* Overlay gris semi-transparente */
+  .overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 1000; /* entre hamburger y sidebar */
+  }
+
+  /* Mostrar overlay cuando sidebar activo */
+  .overlay.active {
+    display: block;
+  }
+
+  /* Hero ocupa todo el ancho */
+  .hero {
+    left: 0;
+    width: 100vw;
+    padding: 10px;
+  }
+
+  /* Ajuste de textos y botones */
+  .hero h1 { font-size: 48px; }
+  .hero-text { font-size: 18px; max-width: 90%; margin: 0 auto; }
+  .hero-buttons { flex-direction: column; gap: 10px; }
+}
